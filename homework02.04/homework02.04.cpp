@@ -19,7 +19,6 @@ int main()
 
 
 
-
 	//Create first Tour
 	TourFirm first("Eazy Tour");
 	//1-create Arry Tour (2 empty tours)
