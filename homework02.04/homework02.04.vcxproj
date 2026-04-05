@@ -129,10 +129,12 @@
   <ItemGroup>
     <ClCompile Include="homework02.04.cpp" />
     <ClCompile Include="Tour.cpp" />
+    <ClCompile Include="TourFirm.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="ArrayTemplate.h" />
     <ClInclude Include="Tour.h" />
+    <ClInclude Include="TourFirm.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

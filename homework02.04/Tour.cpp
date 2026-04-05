@@ -1,5 +1,5 @@
 #include "Tour.h"
-
+#include "ArrayTemplate.h"
 Tour::Tour()
 {
     name = new char[9] {"No info!"};

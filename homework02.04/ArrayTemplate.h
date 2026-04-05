@@ -192,7 +192,7 @@ void addItemStart(T*& arr, int& size, T value) {
 
 template <typename T>
 
-void deleteItem(T*& arr, int &size, T index) 
+void deleteItem(T*& arr, int &size, int index) 
 
 {
 	T* tmp = new T[size -1];
@@ -485,4 +485,29 @@ void carFind(T* arr, int N, const char* user) {
 //	cout  << "PRESS ENTHER TO GO MENU";
 //	cin.ignore(numeric_limits<streamsize>::max(), '\n');
 //	cin.get();
+//}
+
+
+//template <typename T>
+//void TourFind(T* arr, int N, const char* user) {
+//	bool status = false;
+//	for (int i = 0; i < N; i++)
+//	{
+//		 if (_stricmp(arr[i].destination, user) == 0)
+//			{
+//				
+//				
+//
+//				
+//
+//				status = true;
+//				
+//			}
+//
+//		}
+//	}
+//	if (!status)
+//	{
+//		cout << "Tour with your destination is not found!" << endl;
+//	}
 //}
