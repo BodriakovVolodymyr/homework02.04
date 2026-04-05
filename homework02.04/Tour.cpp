@@ -29,6 +29,50 @@ Tour::Tour(const char* name, const char* destination, int price, int duration, b
 	this->fare = fare;
 }
 
+Tour::Tour(const Tour& object)
+{
+	int len_name = strlen(object.name) + 1;
+	this->name = new char[len_name];
+	strcpy_s(this->name, len_name, object.name);
+
+    int len_destination = strlen(object.destination) + 1;
+    this->destination = new char[len_destination];
+    strcpy_s(this->destination, len_destination, object.destination);
+
+    this->price = object.price;
+
+    this->duration = object.duration;
+
+    this->nutrition = object.nutrition;
+
+    this->fare = object.fare;
+}
+
+Tour& Tour::operator=(const Tour& object)
+{
+    delete[] name;
+    delete[] destination;
+    nutrition = false;
+
+    int len_name = strlen(object.name) + 1;
+    this->name = new char[len_name];
+    strcpy_s(this->name, len_name, object.name);
+
+    int len_destination = strlen(object.destination) + 1;
+    this->destination = new char[len_destination];
+    strcpy_s(this->destination, len_destination, object.destination);
+
+    this->price = object.price;
+
+    this->duration = object.duration;
+
+    this->nutrition = object.nutrition;
+
+    this->fare = object.fare;
+
+    return*this;
+}
+
 Tour::~Tour()
 {
 	delete[] name; name = nullptr;

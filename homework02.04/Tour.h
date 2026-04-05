@@ -14,7 +14,8 @@ class Tour
 public:
 	Tour();
 	Tour(const char* name, const char* destination, int price, int duration, bool nutrition, int fare);
-
+	Tour(const Tour& object);
+	Tour& operator=(const Tour& object);
 
 	~Tour();
 
